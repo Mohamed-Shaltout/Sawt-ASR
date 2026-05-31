@@ -1,0 +1,49 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch & ML Model weights
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+*.safetensors
+checkpoints/
+models/weights/
+
+# Logs & Tensorboard
+runs/
+*.log
+logs/
+
+# Data
+data/*.wav
+data/*.mp3
+data/*.flac
+data/*.csv
+data/*.json
+!data/tokenizer*.json
+
+# VS Code / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MacOS
+.DS_Store
+
+# Gradio / Testing
+flagged/
+.pytest_cache/
