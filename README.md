@@ -37,7 +37,7 @@ The framework is highly modular, avoiding "spaghetti code" or scattered labs:
 Clone the repository and install the dependencies:
 
 ```bash
-git clone https://github.com/yourusername/Sawt-ASR.git
+git clone https://github.com/Mohamed-Shaltout/Sawt-ASR.git
 cd Sawt-ASR
 pip install -r requirements.txt
 ```
